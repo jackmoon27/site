@@ -1,1 +1,2 @@
-console.log("Log saving is enabled") 
+const service = "Enabled log service";
+console.log(service);
