@@ -42,6 +42,53 @@
 //   console.log("This is doesn't cost money, so just take it.")
 // }
 
-for (let order = 1; order <= 5; order++) {
-   console.log("Order: " ,order);
+// for (let order = 1; order <= 5; order++) {
+//   console.log("Order: " ,order);
+// }
+
+// function displayLog() {
+//  console.log("Log!");
+//}
+//
+// displayLog();
+// displayLog();
+
+// function showSpeed(speed) {
+//  console.log("Speed:", speed, "km/h");
+// } 
+
+// let speed = 100;
+
+// showSpeed(speed);
+
+// speed = 120;
+
+// showSpeed(speed);
+
+// function имя(параметр1, параметр2) {
+//  return результат;
+// }
+
+// const переменная = имя(значение1, значение2);
+
+// Proportion
+
+// function dataItems(price, count) {
+//   return (price * count); 
+// }
+
+// console.log("Total:", dataItems(20, 7)); 
+
+// const dataItems = (price, count) => {
+//  return (price * count);
+// };
+
+// console.log(dataItems(20, 7));
+
+function getDiscountPrice(price, discount) {
+  const downProportion = 100;
+  const total = (price - ((price * discount) / downProportion))
+  return total;
 }
+
+console.log(getDiscountPrice(200, 10));
